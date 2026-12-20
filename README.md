@@ -83,27 +83,5 @@ The injected attackers are synthetic. CIC-IDS2017 gives a check on real labelled
 
 The MITRE ATT&CK mapping is based on the targeted service only, so treat it as a list of candidate techniques.
 
-## Repository layout
 
-```
-Honeypot_Threat_Research.ipynb   main notebook
-README.md
-results_<dataset>/               created when you run the notebook
-figures_<dataset>/               created when you run the notebook
-```
 
-## Baseline
-
-This work builds on and compares against:
-
-> *Cyber Threat Prediction and Assessment with Machine Learning Approaches*, INDICON 2024. (Add the full author list, DOI and page numbers here.)
-
-The author of this repository is not an author of that paper.
-
-## Author
-
-Ankit Singh, M.Tech, IIT Kanpur
-
-## License
-
-Add a license of your choice (MIT is a common pick for research code).
